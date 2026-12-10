@@ -25,7 +25,7 @@ jobs:
       - name: Extract uploaded website
         run: |
           mkdir -p _site
-          unzip -q PlateShift_Website.zip -d _site
+          unzip -q PlateShift_Website_v2.zip -d _site
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
